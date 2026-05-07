@@ -1,0 +1,51 @@
+﻿.image {
+    width: 150px;
+    height: 150px;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+h1 {
+    margin-right: 170px;
+    margin-left: 170px;
+    text-align: center;
+    display: inline-block;
+    vertical-align: middle;
+}
+
+Nav {
+    width: 150px;
+    border: 2px solid #8c014c;
+    background-color: #8c014c;
+    color: white;
+    float: left;
+}
+
+Li {
+    margin-top: 10px;
+    margin-bottom: 15px;
+}
+
+a {
+    color: chocolate;
+}
+
+table button {
+    margin-left: 170px;
+}
+
+th {
+    text-align:center;
+}
+
+td {
+    border: 1px solid black;
+}
+
+.avis_exist{
+    background-color: green;
+}
+
+.avis_null{
+    background-color: red;
+}
